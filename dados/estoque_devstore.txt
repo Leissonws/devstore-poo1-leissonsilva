@@ -1,0 +1,4 @@
+V;2;Camiseta;80.0;10;M;Azul;Algodao;25.0
+E;3;Fone;100.0;2;12;220
+E;101;Notebook Dell;3500.0;5;24;220
+E;1;Notebook;4500.0;5;24;110
